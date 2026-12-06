@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.pyf.logindemo.mapper.SysUserMapper">
+    <select id="selectSysUserByUserName" resultType="com.pyf.logindemo.entity.SysUser">
+        SELECT user_id,user_name,phonenumber,create_by,create_time,del_flag,password FROM sys_user
+        WHERE user_name = #{username}
+    </select>
+</mapper>
